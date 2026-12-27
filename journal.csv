@@ -1,0 +1,9 @@
+numero,dossier,statut,motif,date,executant,buffer_post_id,tiktok_url,note
+000003,BUSINESS_01,publiee,,2026-12-27,claude,6b314187cd21efd262a4b6c3,https://tiktok.com/@c_jlo/video/7724027150025805089,test de publication
+000098,BUSINESS_01,ecartee,celebrite,2026-12-27,muse,,,test 3
+001000,BUSINESS_01,ecartee,citation_attribuee,2026-12-27,muse,,,test 3
+000400,BUSINESS_01,ecartee,pas_une_liste,2026-12-27,muse,,,test 3
+001912,BUSINESS_01,ecartee,marque,2026-12-27,muse,,,test 3
+002012,BUSINESS_01,ecartee,liste_trop_longue,2026-12-27,muse,,,test 3
+000900,BUSINESS_01,ecartee,liste_trop_longue,2026-12-27,muse,,,test 3
+001955,BUSINESS_01,ecartee,pas_une_liste,2026-12-27,muse,,,test 3
