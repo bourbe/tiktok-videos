@@ -1,0 +1,73 @@
+{
+  "label": "HABIT",
+  "label_plural": "HABITS",
+  "hook": {
+    "lines": [
+      "MOST PEOPLE",
+      "WILL NEVER",
+      "MAKE\u00a0IT."
+    ],
+    "hl": [
+      "MAKE\u00a0IT."
+    ],
+    "sub": "The few who do share 4 habits."
+  },
+  "items": [
+    {
+      "lines": [
+        "THEY KNOW",
+        "THEIR WHY"
+      ],
+      "hl": [
+        "WHY"
+      ],
+      "sub": "A clear reason beats motivation.",
+      "icon": "target"
+    },
+    {
+      "lines": [
+        "THEY LIVE BELOW",
+        "THEIR MEANS"
+      ],
+      "hl": [
+        "BELOW"
+      ],
+      "sub": "Freedom costs less than status.",
+      "icon": "bars"
+    },
+    {
+      "lines": [
+        "THEY NEVER",
+        "STOP LEARNING"
+      ],
+      "hl": [
+        "LEARNING"
+      ],
+      "sub": "Your skills are your salary.",
+      "icon": "book"
+    },
+    {
+      "lines": [
+        "THEY PROTECT",
+        "THEIR HEALTH"
+      ],
+      "hl": [
+        "HEALTH"
+      ],
+      "sub": "No energy, no empire.",
+      "icon": "heart"
+    }
+  ],
+  "cta": {
+    "lines": [
+      "WHICH ONE",
+      "ARE YOU",
+      "MISSING?"
+    ],
+    "hl": [
+      "MISSING?"
+    ],
+    "prompt": "Comment the number"
+  },
+  "changes": []
+}
