@@ -7,4 +7,4 @@ numero,dossier,statut,motif,date,executant,buffer_post_id,tiktok_url,note
 002012,BUSINESS_01,ecartee,liste_trop_longue,2026-12-27,muse,,,test 3
 000900,BUSINESS_01,ecartee,liste_trop_longue,2026-12-27,muse,,,test 3
 001955,BUSINESS_01,ecartee,pas_une_liste,2026-12-27,muse,,,test 3
-000001,BUSINESS_01,brouillon,,2026-12-27,muse,6b314b223e18cd5004c86e01,,test Muse depuis Notion
+000001,BUSINESS_01,publiee,,2026-12-27,muse,,https://www.tiktok.com/@c_jlo/video/7588100305118567712,publiee via TikTok Studio ; brouillon Buffer du test supprime
