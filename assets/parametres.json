@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "drive": {
+    "dossiers": [
+      "METRICOOL/03_BUSINESS/BUSINESS_01",
+      "METRICOOL/03_BUSINESS/BUSINESS_02"
+    ],
+    "extension": ".mp4"
+  },
+  "journal": {
+    "depot": "bourbe/tiktok-videos",
+    "fichier": "journal.csv",
+    "branche": "main"
+  },
+  "buffer": {
+    "organisation": "6b313ce4ae01ada5d33eecb2",
+    "chaine_tiktok": "6b313ea8ff36e1dda2fe2bf9",
+    "compte_tiktok": "c_jlo",
+    "limite_publications_programmees": 10
+  },
+  "publication": {
+    "mode": "reel",
+    "videos_par_passe": 2,
+    "creneaux": [
+      "12:00",
+      "19:00"
+    ],
+    "fuseau": "Europe/Paris",
+    "legende": "Comment the number 👇 Link in bio. #selfimprovement #mindset #personalgrowth",
+    "etiquette_promotional_content": true,
+    "etiquette_contenu_ia": false
+  },
+  "carte_finale": {
+    "kicker": "LINK IN BIO",
+    "line": "Tools to start your online income",
+    "domain": "xyz75.com",
+    "mention": "Ad"
+  },
+  "rendu": {
+    "pace": 1.25
+  }
+}

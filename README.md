@@ -1,25 +1,34 @@
 # tiktok-videos
 
-Dépôt commun à Muse et à Claude pour la skill « vidéo motion TikTok ».
+Dépôt commun à Muse et à Claude pour la skill video-motion-tiktok, version 1.0. Il contient le journal des vidéos traitées, ainsi que les scripts et les ressources de la skill, aux mêmes chemins que dans la skill. Les instructions (SKILL.md et ses fichiers de référence) sont dans la skill elle-même, et en un seul fichier (tout-en-un.md) dans Notion pour Muse.
 
-- `journal.csv` : le journal des vidéos traitées. Une ligne par vidéo, ajoutée par l'IA qui l'a traitée (Muse ou Claude). La prochaine vidéo à traiter est la première de BUSINESS_01, puis de BUSINESS_02, par numéro croissant, qui n'apparaît pas dans le journal.
-- `scripts/` : les scripts de la skill (frames.py, validate_spec.py, render.py). Ils ne demandent que Python 3, numpy, cairocffi et ffmpeg.
-- `assets/polices.zip` : les polices Anton et Inter Display (licence SIL Open Font License 1.1, fichier LICENCES.txt inclus).
+Ce dépôt est public : il ne contient aucune vidéo ni aucun secret. Les identifiants Buffer de `assets/parametres.json` désignent l'organisation et la chaîne ; ils ne donnent aucun accès sans clé.
 
-Les instructions de la skill (déroulé, règles, consigne) sont dans Notion, page « Skill — vidéo motion TikTok ». Ce dépôt ne contient aucune vidéo ni aucun secret.
+## Contenu
 
-## Colonnes du journal
-
-| Colonne | Contenu |
+| Chemin | Rôle |
 | --- | --- |
-| numero | Numéro de la vidéo source, sur 6 chiffres |
-| dossier | BUSINESS_01 ou BUSINESS_02 |
-| statut | publiee, programmee, brouillon, ecartee ou erreur |
-| motif | Motif d'écart (vide sinon) |
-| date | Date du traitement (AAAA-MM-JJ) |
-| executant | muse ou claude |
-| buffer_post_id | Identifiant de la publication dans Buffer |
-| tiktok_url | Lien de la vidéo publiée |
-| note | Remarque libre |
+| `journal.csv` | Journal des vidéos traitées, une ligne par vidéo, écrit par l'IA qui l'a traitée |
+| `assets/parametres.json` | Tous les réglages : dossiers Drive, chaîne Buffer, légende, étiquettes, créneaux, mode (`reel` ou `test`), carte finale |
+| `assets/polices/` | Anton et Inter Display, avec leur licence (SIL Open Font License 1.1) |
+| `assets/exemples/` | Deux fichiers de textes validés (vidéos 01 et 02) |
+| `assets/miniatures/`, `assets/reglages.md` | Les 6 palettes, la miniature de référence et le texte des 3 réglages |
+| `assets/journal-format.csv` | Modèle du journal 1.0 |
+| `scripts/frames.py`, `validate_spec.py`, `render.py` | Planche d'images, contrôle du fichier de textes, rendu (versions testées, jamais modifiées) |
+| `scripts/installer.sh` | Prépare la machine (environnement Python, polices) |
+| `scripts/journal.py` | Lit et écrit le journal (vidéo suivante, ajout, vidéos publiées) |
+| `scripts/creneau.py` | Prochain créneau de publication libre |
+| `scripts/choisir_musique.py` | Piste son, ou musique d'une autre vidéo si la source est muette |
+| `scripts/controle_video.py` | Contrôle de la vidéo produite |
+| `scripts/tout_en_un.py`, `verifier_tests.py` | Version tout-en-un de la skill ; notation du kit de tests |
 
-Une seule IA traite les vidéos à la fois : ne pas lancer Muse et Claude la même nuit.
+`assets/polices.zip` et `assets/exemple_000001.json` sont les fichiers de la version 0.9. `installer.sh` lit encore `polices.zip` si le dossier `assets/polices/` manque.
+
+## Journal
+
+Colonnes : numero, dossier, statut, motif, date, executant, buffer_post_id, tiktok_url, note, version. La colonne version est ajoutée par `journal.py` à la première écriture de la version 1.0.
+
+- Statuts : publiee, programmee, brouillon, ecartee, a_revoir, erreur.
+- La vidéo suivante est la première de BUSINESS_01, puis de BUSINESS_02, par numéro croissant, qui n'apparaît pas dans le journal.
+- Une seule IA par jour : Muse chaque jour, Claude seulement en secours.
+- Message de commit : `journal : NNNNNN statut (executant)`.

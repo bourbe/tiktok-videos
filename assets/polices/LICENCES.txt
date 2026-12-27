@@ -1,0 +1,3 @@
+Anton-Regular.ttf : SIL Open Font License 1.1 (Google Fonts).
+InterDisplay-Regular.otf et InterDisplay-Bold.otf : SIL Open Font License 1.1 (projet Inter, rsms.me/inter).
+Ces licences autorisent la copie et la redistribution des polices avec ce fichier.

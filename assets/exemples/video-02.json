@@ -1,0 +1,97 @@
+{
+  "label": "SKILL",
+  "label_plural": "SKILLS",
+  "hook": {
+    "lines": [
+      "6 HIGH-INCOME",
+      "SKILLS TO",
+      "LEARN NOW."
+    ],
+    "hl": [
+      "LEARN NOW."
+    ],
+    "sub": "Save this before you forget."
+  },
+  "items": [
+    {
+      "lines": [
+        "EMAIL",
+        "WRITING"
+      ],
+      "hl": [
+        "EMAIL"
+      ],
+      "sub": "Every brand needs emails that sell.",
+      "icon": "mail"
+    },
+    {
+      "lines": [
+        "GRAPHIC",
+        "DESIGN"
+      ],
+      "hl": [
+        "DESIGN"
+      ],
+      "sub": "Good visuals stop the scroll.",
+      "icon": "pen"
+    },
+    {
+      "lines": [
+        "SOCIAL MEDIA",
+        "GROWTH"
+      ],
+      "hl": [
+        "GROWTH"
+      ],
+      "sub": "Turn attention into an audience.",
+      "icon": "growth"
+    },
+    {
+      "lines": [
+        "COPYWRITING"
+      ],
+      "hl": [
+        "COPYWRITING"
+      ],
+      "sub": "Sell with sentences, not discounts.",
+      "icon": "copy"
+    },
+    {
+      "lines": [
+        "CODING"
+      ],
+      "hl": [
+        "CODING"
+      ],
+      "sub": "Software runs every business.",
+      "icon": "code"
+    },
+    {
+      "lines": [
+        "BUILDING",
+        "BRANDS"
+      ],
+      "hl": [
+        "BRANDS"
+      ],
+      "sub": "People buy from brands they trust.",
+      "icon": "star"
+    }
+  ],
+  "cta": {
+    "lines": [
+      "WHICH ONE",
+      "WILL YOU",
+      "LEARN FIRST?"
+    ],
+    "hl": [
+      "FIRST?"
+    ],
+    "prompt": "Comment the number"
+  },
+  "changes": [
+    "DEISGN -> DESIGN",
+    "COPY WRITING -> COPYWRITING",
+    "income amount per month removed, hook reworded as high-income skills"
+  ]
+}
