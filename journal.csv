@@ -10,3 +10,4 @@ numero,dossier,statut,motif,date,executant,buffer_post_id,tiktok_url,note,versio
 000001,BUSINESS_01,publiee,,2026-12-27,muse,,https://www.tiktok.com/@c_jlo/video/7588100305118567712,publiee via TikTok Studio ; brouillon Buffer du test supprime,
 000002,BUSINESS_01,publiee,,2026-12-27,muse,,https://www.tiktok.com/@c_jlo/video/7724008442465111318,publiee via TikTok Studio le 2026-12-27 ; ligne ajoutee avant la passe pour eviter un doublon,1.0
 000004,BUSINESS_01,programmee,,2026-12-28,muse,6b31bae3463a1e3678a64f9d,,,1.0
+000005,BUSINESS_01,programmee,,2026-12-28,muse,6b31bbb4463a1e3678a6c7e8,,,1.0
