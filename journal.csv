@@ -11,8 +11,12 @@ numero,dossier,statut,motif,date,executant,buffer_post_id,tiktok_url,note,versio
 000002,BUSINESS_01,publiee,,2026-12-27,muse,,https://www.tiktok.com/@c_jlo/video/7724008442465111318,publiee via TikTok Studio le 2026-12-27 ; ligne ajoutee avant la passe pour eviter un doublon,1.0
 000004,BUSINESS_01,publiee,,2026-12-28,muse,6b31bae3463a1e3678a64f9d,https://tiktok.com/@c_jlo/video/7724308350061546785,,1.0
 000005,BUSINESS_01,publiee,,2026-12-28,muse,6b31bbb4463a1e3678a6c7e8,https://tiktok.com/@c_jlo/video/7724417222118083879,,1.0
-000006,BUSINESS_01,programmee,,2026-12-29,muse,6b330c9113c76ae0620c0728,,,1.0
+000006,BUSINESS_01,publiee,,2026-12-29,muse,6b330c9113c76ae0620c0728,https://tiktok.com/@c_jlo/video/7724679506505501991,,1.0
 000007,BUSINESS_01,ecartee,autre_langue,2026-12-29,muse,,,"Le texte a l'ecran est en neerlandais, pas en anglais.",1.0
 000008,BUSINESS_01,ecartee,marque,2026-12-29,muse,,,LinkedIn mis en avant avec son logo et un point dedie.,1.0
 000009,BUSINESS_01,ecartee,marque,2026-12-29,muse,,,"Instagram et Facebook au centre, contenu date de 2020.",1.0
-000010,BUSINESS_01,programmee,,2026-12-29,muse,6b332e29f01cea63a0cfb820,,,1.0
+000010,BUSINESS_01,publiee,,2026-12-29,muse,6b332e29f01cea63a0cfb820,https://tiktok.com/@c_jlo/video/7724788338871258401,,1.0
+000011,BUSINESS_01,ecartee,liste_trop_longue,2026-12-30,muse,,,"La liste compte 8 points, au-dela du maximum de 7.",1.0
+000012,BUSINESS_01,ecartee,marque,2026-12-30,muse,,,"Instagram, ClickFunnels, Stripe et PayPal mis en avant, contenu date de 2020.",1.0
+000013,BUSINESS_01,programmee,,2026-12-30,muse,6b345d3f816c717eb7676c50,,,1.0
+000014,BUSINESS_01,programmee,,2026-12-30,muse,6b345dc157756705bf886c2a,,,1.0
