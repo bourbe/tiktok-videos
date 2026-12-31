@@ -18,5 +18,10 @@ numero,dossier,statut,motif,date,executant,buffer_post_id,tiktok_url,note,versio
 000010,BUSINESS_01,publiee,,2026-12-29,muse,6b332e29f01cea63a0cfb820,https://tiktok.com/@c_jlo/video/7724788338871258401,,1.0
 000011,BUSINESS_01,ecartee,liste_trop_longue,2026-12-30,muse,,,"La liste compte 8 points, au-dela du maximum de 7.",1.0
 000012,BUSINESS_01,ecartee,marque,2026-12-30,muse,,,"Instagram, ClickFunnels, Stripe et PayPal mis en avant, contenu date de 2020.",1.0
-000013,BUSINESS_01,programmee,,2026-12-30,muse,6b345d3f816c717eb7676c50,,,1.0
-000014,BUSINESS_01,programmee,,2026-12-30,muse,6b345dc157756705bf886c2a,,,1.0
+000013,BUSINESS_01,publiee,,2026-12-30,muse,6b345d3f816c717eb7676c50,https://tiktok.com/@c_jlo/video/7725050622101212449,,1.0
+000014,BUSINESS_01,publiee,,2026-12-30,muse,6b345dc157756705bf886c2a,https://tiktok.com/@c_jlo/video/7725159320261774625,,1.0
+000015,BUSINESS_01,ecartee,marque,2026-12-31,muse,,,"Facebook mis en avant, sujet entier de la video.",1.0
+000016,BUSINESS_01,ecartee,liste_trop_longue,2026-12-31,muse,,,"La liste compte 8 points, au-dela du maximum de 7.",1.0
+000017,BUSINESS_01,programmee,,2026-12-31,muse,6b35caf15871fb99d5a5fd64,,,1.0
+000018,BUSINESS_01,ecartee,liste_trop_longue,2026-12-31,muse,,,"La liste compte 9 points, au-dela du maximum de 7.",1.0
+000019,BUSINESS_01,programmee,,2026-12-31,muse,6b35cb631ce30ac4b742de0d,,,1.0
