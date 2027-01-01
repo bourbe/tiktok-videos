@@ -22,6 +22,14 @@ numero,dossier,statut,motif,date,executant,buffer_post_id,tiktok_url,note,versio
 000014,BUSINESS_01,publiee,,2026-12-30,muse,6b345dc157756705bf886c2a,https://tiktok.com/@c_jlo/video/7725159320261774625,,1.0
 000015,BUSINESS_01,ecartee,marque,2026-12-31,muse,,,"Facebook mis en avant, sujet entier de la video.",1.0
 000016,BUSINESS_01,ecartee,liste_trop_longue,2026-12-31,muse,,,"La liste compte 8 points, au-dela du maximum de 7.",1.0
-000017,BUSINESS_01,programmee,,2026-12-31,muse,6b35caf15871fb99d5a5fd64,,,1.0
+000017,BUSINESS_01,publiee,,2026-12-31,muse,6b35caf15871fb99d5a5fd64,https://tiktok.com/@c_jlo/video/7725421715353799969,,1.0
 000018,BUSINESS_01,ecartee,liste_trop_longue,2026-12-31,muse,,,"La liste compte 9 points, au-dela du maximum de 7.",1.0
-000019,BUSINESS_01,programmee,,2026-12-31,muse,6b35cb631ce30ac4b742de0d,,,1.0
+000019,BUSINESS_01,publiee,,2026-12-31,muse,6b35cb631ce30ac4b742de0d,https://tiktok.com/@c_jlo/video/7725530370577321249,,1.0
+000020,BUSINESS_01,ecartee,pas_une_liste,2027-01-01,muse,,,"Seulement deux changements d'etat d'esprit, pas une liste d'au moins trois points.",1.0
+000021,BUSINESS_01,programmee,,2027-01-01,muse,6b3712614ded4d9c91b96922,,,1.0
+000022,BUSINESS_01,ecartee,liste_trop_longue,2027-01-01,muse,,,"La liste compte 8 points, au-dela du maximum de 7.",1.0
+000023,BUSINESS_01,ecartee,marque,2027-01-01,muse,,,"IGTV et Instagram mis en avant, sujet entier de la video.",1.0
+000024,BUSINESS_01,ecartee,liste_trop_longue,2027-01-01,muse,,,"La liste compte 10 points, au-dela du maximum de 7.",1.0
+000025,BUSINESS_01,ecartee,liste_trop_longue,2027-01-01,muse,,,"La liste compte 10 points, au-dela du maximum de 7.",1.0
+000026,BUSINESS_01,ecartee,marque,2027-01-01,muse,,,"Instagram mis en avant, sujet entier de la video.",1.0
+000027,BUSINESS_01,programmee,,2027-01-01,muse,6b3712fcbb0f54f22d34bd3b,,,1.0
