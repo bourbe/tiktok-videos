@@ -26,10 +26,12 @@ numero,dossier,statut,motif,date,executant,buffer_post_id,tiktok_url,note,versio
 000018,BUSINESS_01,ecartee,liste_trop_longue,2026-12-31,muse,,,"La liste compte 9 points, au-dela du maximum de 7.",1.0
 000019,BUSINESS_01,publiee,,2026-12-31,muse,6b35cb631ce30ac4b742de0d,https://tiktok.com/@c_jlo/video/7725530370577321249,,1.0
 000020,BUSINESS_01,ecartee,pas_une_liste,2027-01-01,muse,,,"Seulement deux changements d'etat d'esprit, pas une liste d'au moins trois points.",1.0
-000021,BUSINESS_01,programmee,,2027-01-01,muse,6b3712614ded4d9c91b96922,,,1.0
+000021,BUSINESS_01,publiee,,2027-01-01,muse,6b3712614ded4d9c91b96922,https://tiktok.com/@c_jlo/video/7725792666339904807,,1.0
 000022,BUSINESS_01,ecartee,liste_trop_longue,2027-01-01,muse,,,"La liste compte 8 points, au-dela du maximum de 7.",1.0
 000023,BUSINESS_01,ecartee,marque,2027-01-01,muse,,,"IGTV et Instagram mis en avant, sujet entier de la video.",1.0
 000024,BUSINESS_01,ecartee,liste_trop_longue,2027-01-01,muse,,,"La liste compte 10 points, au-dela du maximum de 7.",1.0
 000025,BUSINESS_01,ecartee,liste_trop_longue,2027-01-01,muse,,,"La liste compte 10 points, au-dela du maximum de 7.",1.0
 000026,BUSINESS_01,ecartee,marque,2027-01-01,muse,,,"Instagram mis en avant, sujet entier de la video.",1.0
-000027,BUSINESS_01,programmee,,2027-01-01,muse,6b3712fcbb0f54f22d34bd3b,,,1.0
+000027,BUSINESS_01,publiee,,2027-01-01,muse,6b3712fcbb0f54f22d34bd3b,https://tiktok.com/@c_jlo/video/7725901936519613729,,1.0
+000028,BUSINESS_01,programmee,,2027-01-02,muse,6b38530e57624d7ef7104c15,,,1.0
+000029,BUSINESS_01,programmee,,2027-01-02,muse,6b38538b7dc5efb2738b9f1d,,,1.0
